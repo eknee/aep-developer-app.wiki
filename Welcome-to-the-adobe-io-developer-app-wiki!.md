@@ -1,4 +1,4 @@
-# Welcome to the adobe-io-developer-app wiki!
+# Overview  
 Below is a detailed set of instructions for how you can deploy and use the application:
 
 * Deploy and Install the adobe-io-developer-app
@@ -7,8 +7,12 @@ Below is a detailed set of instructions for how you can deploy and use the appli
 
 
 
+
+***
+
+
 ## Deploy and Install the adobe-io-developer-app:
->This instruction list applies for users installing via linux or WSL
+_This instruction list applies for users installing via linux or WSL_
 
 1. Download the [adobe-io-developer-app](https://github.com/eknee/adobe-io-developer-app.git) repo to your local computer  
 
@@ -42,6 +46,8 @@ Below is a detailed set of instructions for how you can deploy and use the appli
 
    You should then see the following response in your console:
    `Started server at http://localhost:3000`
+
+***
 
 ## How to use the app with Postman
 Import the postman collection from the directory you downloaded the repo into Adobe I/O Auth Collection. You should see the following in postman
