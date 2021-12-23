@@ -1,17 +1,9 @@
-# Overview  
-Below is a detailed set of instructions for how you can deploy and use the application:
-
-* Deploy and Install the adobe-io-developer-app
-* How to use the app with Postman
-* How to use the app with Adobe I/O Webhooks
-
-
-
+# Overview 
+A simple step-by-step guide for you install the app on your local machine and run it
 
 ***
 
-
-## Deploy and Install the adobe-io-developer-app:
+## Tutorial Guide:
 _This instruction list applies for users installing via linux or WSL_
 
 1. Download the [adobe-io-developer-app](https://github.com/eknee/adobe-io-developer-app.git) repo to your local computer  
