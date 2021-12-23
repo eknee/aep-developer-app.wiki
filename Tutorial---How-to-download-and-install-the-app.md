@@ -1,9 +1,9 @@
-# Overview 
+# Tutorial Overview
 A simple step-by-step guide for you install the app on your local machine and run it
 
 ***
 
-## Tutorial Guide:
+# Step-by-Step Guide:
 _This instruction list applies for users installing via linux or WSL_
 
 1. Download the [adobe-io-developer-app](https://github.com/eknee/adobe-io-developer-app.git) repo to your local computer  
