@@ -11,17 +11,26 @@ In this tutorial you'll learn how to leverage the [Adobe I/O Developer App]() to
 
 # Step-by-Step Guide
 
+## Import the Adobe I/O Auth Postman Collection
 1. Download and install the Adobe I/O Developer App -> instructions can be found [here](wiki/Tutorial-%7C-How-to-download-and-install-the-app)
 1. Download and install [Postman](https://www.postman.com/downloads/)
-1. Open Postman and click on `File -> Import`
-   
-1. Import the postman collection from repo you downloaded in `step 1` named `Adobe I-O Auth.postman_collection.json`
-1. 
+1. Open Postman and click on `File -> Import` from the application menu
+1. Drag 'n drop or open the directory and select the `Adobe I-O Auth.postman_collection.json` file from repo you downloaded in `step 1`
+1. Click `Import`
+1. Navigate to your default workspace in postman and you should now see a collection named `Adobe I/O Auth`
 
+## Setup your Adobe I/O Project
+1. Open a browser window and navigate to the below url:
+   ```
+   https://console.adobe.io
+   ```
+2. Create an Adobe ID or login with your existing Adobe ID `<email>/<password>`
 
-The request is pre-configured to use use the existing postman environment variables you can download with your integration in Adobe I/O  
+   > Note in order to use Experience Cloud product API's and subscribe to events your company administrator must assign you the necessary permissions and developer rights per Adobe application via the Adobe Admin Console. You can learn more at this link.
+   >    
+   > _*The remaining part of this tutorial is going to assume you have created your own Adobe ID and are not currently part of an Adobe Org_
 
-![Screenshot](/images/postman_request.png)
+3. Once logged in create a new project
 
 A successful response should return the payload shown below which is automatically parsed and appended to your environments ACCESS_TOKEN variable.  You can then reference that in all subsequent calls.
 ```
