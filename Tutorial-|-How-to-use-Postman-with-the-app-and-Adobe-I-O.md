@@ -28,7 +28,7 @@ In this tutorial you'll learn how to leverage the [Adobe I/O Developer App]() to
 
    > Note in order to use Experience Cloud product API's and subscribe to events your company administrator must assign you the necessary permissions and developer rights per Adobe application via the Adobe Admin Console. You can learn more at this link.
    >    
-   > _*The remaining part of this tutorial is going to assume you have created your own Adobe ID and are not currently part of an Adobe Org_
+   > _*The remaining part of this tutorial assumes you have access to Experience Platform and have been assigned the appropriate permissions and developer rights_
 
 3. Once logged in create a new project
 
