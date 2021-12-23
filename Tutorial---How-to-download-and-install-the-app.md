@@ -1,4 +1,4 @@
-# Tutorial Overview
+# Overview
 A simple step-by-step guide for you install the app on your local machine and run it
 
 ***
