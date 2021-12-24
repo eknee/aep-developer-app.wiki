@@ -20,15 +20,15 @@ In this tutorial you'll learn how to leverage the [Adobe I/O Developer App]() to
 
 1. Drag 'n drop or open the directory and select the `Adobe I-O Auth.postman_collection.json` file from repo you downloaded in `step 1`  
 
-   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-select-file.png" width="300" height="300" />
+   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-select-file.png" width="300" height="auto" />
 
 1. Click `Import`  
 
-   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-import-file.png" width="300" height="300" />
+   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-import-file.png" width="300" height="auto" />
 
 1. Navigate to your default workspace in postman and you should now see a collection named `Adobe I/O Auth`  
 
-   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-adobe-io-auth-collection.png" width="300" height="300" />
+   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-adobe-io-auth-collection.png" width="300" height="auto" />
 
 ## Setup your Adobe I/O Project
 1. Open a browser window and navigate to the below url:
