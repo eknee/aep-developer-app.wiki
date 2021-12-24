@@ -14,10 +14,21 @@ In this tutorial you'll learn how to leverage the [Adobe I/O Developer App]() to
 ## Import the Adobe I/O Auth Postman Collection
 1. Download and install the Adobe I/O Developer App -> instructions can be found [here](wiki/Tutorial-%7C-How-to-download-and-install-the-app)
 1. Download and install [Postman](https://www.postman.com/downloads/)
-1. Open Postman and click on `File -> Import` from the application menu
-1. Drag 'n drop or open the directory and select the `Adobe I-O Auth.postman_collection.json` file from repo you downloaded in `step 1`
-1. Click `Import`
-1. Navigate to your default workspace in postman and you should now see a collection named `Adobe I/O Auth`
+1. Open Postman and click on `File -> Import` from the application menu  
+
+   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-menu-import.png" width="300" height="300" />
+
+1. Drag 'n drop or open the directory and select the `Adobe I-O Auth.postman_collection.json` file from repo you downloaded in `step 1`  
+
+   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-select-file.png" width="300" height="300" />
+
+1. Click `Import`  
+
+   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-import-file.png" width="300" height="300" />
+
+1. Navigate to your default workspace in postman and you should now see a collection named `Adobe I/O Auth`  
+
+   <img src="https://github.com/eknee/adobe-io-developer-app/blob/main/images/wiki/postman-adobe-io-auth-collection.png" width="300" height="300" />
 
 ## Setup your Adobe I/O Project
 1. Open a browser window and navigate to the below url:
@@ -31,6 +42,8 @@ In this tutorial you'll learn how to leverage the [Adobe I/O Developer App]() to
    > _*The remaining part of this tutorial assumes you have access to Experience Platform and have been assigned the appropriate permissions and developer rights_
 
 3. Once logged in create a new project
+
+4. Rename your project something descriptive by clicking the `Edit Project` button at the top right of the screen
 
 A successful response should return the payload shown below which is automatically parsed and appended to your environments ACCESS_TOKEN variable.  You can then reference that in all subsequent calls.
 ```
