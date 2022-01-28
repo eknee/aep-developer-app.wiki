@@ -1,9 +1,9 @@
 # Overview
 
-In this tutorial you will learn how to leverage the [Adobe I/O Developer App](https://github.com/eknee/adobe-io-developer-app) to generate an access token to use with the Adobe application APIs.
+In this tutorial you will learn how to leverage the [AEP Developer App](https://github.com/eknee/aep-developer-app) to generate an access token to use with the Adobe application APIs.
 
 ## Pre-requisites
-* Adobe I/O Developer App
+* AEP Developer App
 * Postman
 * Adobe I/O Project
 * Access to at least one Experience Cloud application
