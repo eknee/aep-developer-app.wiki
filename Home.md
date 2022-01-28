@@ -1,4 +1,4 @@
-# Welcome to the adobe-io-developer-app wiki!
+# Welcome to the aep-developer-app wiki!
 
 ## Wiki Links
 * [Tutorial - How to download and install the app](Tutorial-%7C-How-to-download-and-install-the-app)  
