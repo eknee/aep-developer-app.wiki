@@ -13,7 +13,7 @@ In this tutorial you will learn how to leverage the [AEP Developer App](https://
 # Step-by-Step Guide
 
 ## Import the Adobe I/O Auth Postman Collection
-1. Download and install the Adobe I/O Developer App -> instructions can be found [here](wiki/Tutorial-%7C-How-to-download-and-install-the-app)
+1. Download and install the AEP Developer App -> instructions can be found [here](wiki/Tutorial-%7C-How-to-download-and-install-the-app)
 1. Download and install [Postman](https://www.postman.com/downloads/)
 1. Open Postman and click on `File -> Import` from the application menu  
 
